@@ -1,4 +1,5 @@
 ## About this fork
+All credit goes to TJPoorman. 
 Goal is to simply get it back to working again. Maintaining this fork is not in my interests, so keep that in mind. May do so if enough interest is garnered.
 All contents will be vibe coded and only fixed professionally if I can find the time.
 
