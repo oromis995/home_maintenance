@@ -21,10 +21,10 @@
                         "heading": "Titre de la Tâche"
                     },
                     "interval_value": {
-                        "heading": "Intervale"
+                        "heading": "Intervalle"
                     },
                     "interval_type": {
-                        "heading": "Type d'Intervale"
+                        "heading": "Type d'Intervalle"
                     },
                     "last_performed": {
                         "heading": "Dernière exécution",
@@ -70,10 +70,10 @@
                 "title": "Modifier Tâche",
                 "fields": {
                     "interval_value": {
-                        "heading": "Intervale"
+                        "heading": "Intervalle"
                     },
                     "interval_type": {
-                        "heading": "Type d'Intervale"
+                        "heading": "Type d'Intervalle"
                     },
                     "last_performed": {
                         "heading": "Dernière exécution",

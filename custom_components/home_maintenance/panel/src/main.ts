@@ -79,7 +79,7 @@ export class HomeMaintenancePanel extends LitElement {
                     task.tagIcon ? html`<ha-icon .icon=${task.tagIcon}></ha-icon>` : nothing,
             },
             title: {
-                title: 'Title',
+                title: localize('panel.cards.new.fields.title.heading', this.hass!.language),
                 main: true,
                 showNarrow: true,
                 sortable: true,
@@ -97,7 +97,7 @@ export class HomeMaintenancePanel extends LitElement {
                 },
             },
             interval_days: {
-                title: 'Interval',
+                title: localize('panel.cards.new.fields.interval_value.heading', this.hass!.language),
                 showNarrow: false,
                 sortable: true,
                 minWidth: "100px",
@@ -110,7 +110,7 @@ export class HomeMaintenancePanel extends LitElement {
                 }
             },
             last_performed: {
-                title: 'Last Performed',
+                title: localize('panel.cards.new.fields.last_performed.heading', this.hass!.language),
                 showNarrow: false,
                 sortable: true,
                 minWidth: "150px",
@@ -127,8 +127,8 @@ export class HomeMaintenancePanel extends LitElement {
                 showNarrow: true,
                 sortable: true,
                 direction: "asc",
-                minWidth: "100px",
-                maxWidth: "100px",
+                minWidth: "150px",
+                maxWidth: "150px",
                 template: (task: any) => {
                     const now = new Date();
                     const next = new Date(task.next_due);
@@ -301,11 +301,12 @@ export class HomeMaintenancePanel extends LitElement {
         }
     }
 
-    private _computeHelper = (schema: { name: string }): string => {
+    // undefined, not "": HA's inputs reserve a line for an empty helper
+    private _computeHelper = (schema: { name: string }): string | undefined => {
         try {
-            return localize(`panel.cards.new.fields.${schema.name}.helper`, this.hass!.language) ?? "";
+            return localize(`panel.cards.new.fields.${schema.name}.helper`, this.hass!.language) || undefined;
         } catch {
-            return "";
+            return undefined;
         }
     }
 
@@ -317,11 +318,11 @@ export class HomeMaintenancePanel extends LitElement {
         }
     }
 
-    private _computeEditHelper = (schema: { name: string }): string => {
+    private _computeEditHelper = (schema: { name: string }): string | undefined => {
         try {
-            return localize(`panel.dialog.edit_task.fields.${schema.name}.helper`, this.hass!.language) ?? "";
+            return localize(`panel.dialog.edit_task.fields.${schema.name}.helper`, this.hass!.language) || undefined;
         } catch {
-            return "";
+            return undefined;
         }
     }
 
