@@ -1,6 +1,6 @@
 ## About this fork
 All credit goes to TJPoorman. 
-Goal is to keep things lean and get it back to working again, while addressing issues and PRs from the core project while they are there. Maintaining this fork is not in my interests, so I will likely only notice issues if I encounter them myself, or if someone adds issues. So if you see something wrong, say something.
+Goal is to keep things lean and get it back to working again, while addressing issues and PRs from the core project while they are there. I will likely only notice issues if I encounter them myself, or if someone adds issues, so if you see something wrong, say something.
 
 
 
