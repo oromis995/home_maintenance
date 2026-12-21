@@ -11,15 +11,13 @@
   "author": "TJPoorman",
   "license": "ISC",
   "devDependencies": {
-    "esbuild": "^0.25.5",
-    "lit": "^3.3.0",
-    "typescript": "^5.8.3"
+    "esbuild": "^0.28.2",
+    "lit": "^3.3.3",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
-    "custom-card-helpers": "^1.9.0",
-    "@material/mwc-select": "latest",
-    "@material/mwc-list": "latest",
     "@mdi/js": "7.4.47",
-    "@mdi/svg": "7.4.47"
+    "custom-card-helpers": "^2.2.1",
+    "intl-messageformat": "^12.2.2"
   }
 }
