@@ -18,7 +18,7 @@ jobs:
           sed -i 's/v0.0.0/${{ steps.version.outputs.version }}/' custom_components/home_maintenance/manifest.json
 
           cd custom_components/home_maintenance/
-          zip ../../home_maintenance.zip ./* translations/* panel/dist/* -x '.*'
+          zip ../../home_maintenance.zip ./* translations/* panel/dist/* brand/* -x '.*'
       - name: Upload ZIP to Release
         uses: softprops/action-gh-release@v2
         with:
