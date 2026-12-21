@@ -1,0 +1,28 @@
+{
+  "config": {
+    "flow_title": "Home Maintenance",
+    "step": {
+      "user": {
+        "title": "Configura Home Maintenance",
+        "description": "Inizializza l'integrazione Home Maintenance.",
+        "data": {
+          "admin_only": "Autorizza l'accesso al pannello solo agli amministratori",
+          "sidebar_title": "Il nome per questa integrazione nella barra laterale."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "È consentita una sola istanza di Home Maintenance."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "admin_only": "Autorizza l'accesso al pannello solo agli amministratori",
+          "sidebar_title": "Il nome per questa integrazione nella barra laterale."
+        }
+      }
+    }
+  }
+}

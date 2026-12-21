@@ -1,0 +1,102 @@
+{
+    "common": {
+        "loading": "Caricamento...",
+        "none": "Nessuno",
+        "no_tasks": "Nessuna mansione trovata."
+    },
+    "intervals": {
+        "day": "Giorno",
+        "days": "Giorni",
+        "week": "Settimana",
+        "weeks": "Settimane",
+        "month": "Mese",
+        "months": "Mesi"
+    },
+    "panel": {
+        "cards": {
+            "new": {
+                "title": "Crea nuova mansione",
+                "fields": {
+                    "title": {
+                        "heading": "Titolo mansione"
+                    },
+                    "interval_value": {
+                        "heading": "Intervallo"
+                    },
+                    "interval_type": {
+                        "heading": "Tipo di intervallo"
+                    },
+                    "last_performed": {
+                        "heading": "Ultima esecuzione",
+                        "helper": "Lasciate vuoto per usare la data di oggi"
+                    },
+                    "tag": {
+                        "heading": "Tag"
+                    },
+                    "icon": {
+                        "heading": "Icona"
+                    },
+                    "label": {
+                        "heading": "Etichetta/e"
+                    }
+                },
+                "sections": {
+                    "optional": "Impostazioni opzionali"
+                },
+                "actions": {
+                    "add_task": "Aggiungi mansione"
+                },
+                "alerts": {
+                    "required": "Cortesiemente, riempite ogni campo.",
+                    "error": "Errore nell'aggiungere una mansione. Controllate la console per i dettagli."
+                }
+            },
+            "current": {
+                "title": "Mansioni attuali",
+                "no_items": "Nessuna mansione trovata.",
+                "every": "ogni",
+                "last": "Ultima",
+                "next": "Prossima scadenza",
+                "actions": {
+                    "complete": "Completa",
+                    "edit": "Modifica",
+                    "remove": "Rimuovi"
+                },
+                "confirm_remove": "Siete sicuri di voler rimuovere questa mansione?"
+            }
+        },
+        "dialog": {
+            "edit_task": {
+                "title": "Modifica mansione",
+                "fields": {
+                    "interval_value": {
+                        "heading": "Intervallo"
+                    },
+                    "interval_type": {
+                        "heading": "Tipo di intervallo"
+                    },
+                    "last_performed": {
+                        "heading": "Ultima esecuzione",
+                        "helper": "Lasciate vuoto per usare la data di oggi"
+                    },
+                    "tag": {
+                        "heading": "Tag"
+                    },
+                    "icon": {
+                        "heading": "Icona"
+                    },
+                    "label": {
+                        "heading": "Etichetta/e"
+                    }
+                },
+                "sections": {
+                    "optional": "Impostazioni opzionali"
+                },
+                "actions": {
+                    "cancel": "Annulla",
+                    "save": "Salva"
+                }
+            }
+        }
+    }
+}

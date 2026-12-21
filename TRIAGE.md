@@ -9,8 +9,6 @@ Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstre
 
 ## Translations
 
-- PR #104 French, PR #106 Ukrainian: new files, merge clean.
-- PR #99 loads the German file: conflicts, small.
 - Issue #59 asks for Dutch: no PR.
 
 ## UI and README
