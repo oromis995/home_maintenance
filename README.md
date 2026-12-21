@@ -1,3 +1,7 @@
+## About this fork
+Goal is to simply get it back to working again. Maintaining this fork is not in my interests, so keep that in mind.
+All contents will be vibe coded and only fixed professionally if I can find the time.
+
 # 🏠 Home Maintenance Tracker for Home Assistant
 
 Keep your home in top shape by tracking recurring maintenance tasks right inside Home Assistant!
