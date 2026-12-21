@@ -59,6 +59,18 @@ Work lands here; upstream may merge any of it, so keep it mergeable.
 
 ## Testing
 
+- Unit tests in `tests/` cover main functionality only; keep them short and
+  few. CI (`tests.yml`) runs them on HA at `hacs.json`'s minimum and at the
+  version pinned in `requirements.txt`.
+- The harness is `pytest-homeassistant-custom-component`; each release pins
+  one HA version. Raising either HA version means switching to the harness
+  release that pins it: in `requirements.txt` or in `tests.yml`.
+- Install with HA's `package_constraints.txt` for that version (as
+  `scripts/setup` does), or dependencies drift from what HA pins.
+- Tests stub the sidebar panel (HA's frontend package isn't installed) and
+  look sensors up by task ID, since HA's entity ID naming varies by version.
+- `config_flow.py`'s `VERSION = "1.1.0"` is a string where HA expects an int.
+  Existing entries store that string, so leave it.
 - The owner tests on their own Home Assistant through HACS, after release.
 - Tasks live in `/config/.storage/home_maintenance.storage`; updating the
   integration's files leaves them in place.
