@@ -11,11 +11,11 @@ Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstre
 
 - Issue #59 asks for Dutch: no PR.
 
-## UI and README
+## Panel layout (seen on v1.5.6, no issue)
 
-- Issue #111 Add Task button unstyled; PR #96, PR #107 restyle it. Both
-  conflict; check the button first, #122 changed it to ha-button.
-- PR #97 README wording: clean. Keep the fork note at the top.
+- Large gaps between Task Title, Interval and Interval Type; desktop and
+  Android.
+- "Next Due" column header cut off as "Next …" on desktop.
 
 ## Task fields
 
