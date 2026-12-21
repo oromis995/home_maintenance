@@ -7,15 +7,13 @@ they land.
 Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstream/pr/*'`.
 "Conflicts" means against main.
 
-## Translations
-
-- Issue #59 asks for Dutch: no PR.
-
 ## Panel layout (seen on v1.5.6, no issue)
 
 - Large gaps between Task Title, Interval and Interval Type; desktop and
   Android.
-- "Next Due" column header cut off as "Next …" on desktop.
+- "Next Due" column header cut off as "Next …" on desktop: the column's
+  `maxWidth` is 100px.
+- Column headers "Interval" and "Last Performed" are hardcoded English.
 
 ## Task fields
 

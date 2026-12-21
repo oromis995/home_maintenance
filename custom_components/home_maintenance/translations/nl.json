@@ -1,0 +1,28 @@
+{
+  "config": {
+    "flow_title": "Home Maintenance",
+    "step": {
+      "user": {
+        "title": "Configureer Home Maintenance",
+        "description": "Stel de Home Maintenance-integratie in.",
+        "data": {
+          "admin_only": "Paneel alleen voor beheerders",
+          "sidebar_title": "De naam van deze integratie in de zijbalk."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Er is slechts één instantie van Home Maintenance toegestaan."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "admin_only": "Paneel alleen voor beheerders",
+          "sidebar_title": "De naam van deze integratie in de zijbalk."
+        }
+      }
+    }
+  }
+}

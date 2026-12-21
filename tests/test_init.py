@@ -97,3 +97,20 @@ async def test_complete_task(hass: HomeAssistant, hass_storage: dict[str, Any]) 
     assert hass.states.get(entity_id).state == "off"
     stored = {t["id"]: t for t in hass_storage[STORAGE_KEY]["data"]}
     assert stored["gutters"]["last_performed"] == today
+
+
+@pytest.mark.usefixtures("setup")
+async def test_options(hass: HomeAssistant) -> None:
+    """The options dialog opens and saves; the integration's Configure button."""
+    entry = hass.config_entries.async_entries(DOMAIN)[0]
+    with (
+        patch("custom_components.home_maintenance.async_register_panel"),
+        patch("custom_components.home_maintenance.async_unregister_panel"),
+    ):
+        form = await hass.config_entries.options.async_init(entry.entry_id)
+        assert form["type"] is FlowResultType.FORM
+        await hass.config_entries.options.async_configure(
+            form["flow_id"], {"admin_only": False, "sidebar_title": "Chores"}
+        )
+        await hass.async_block_till_done()
+    assert entry.options == {"admin_only": False, "sidebar_title": "Chores"}

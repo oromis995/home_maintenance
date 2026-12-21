@@ -665,4 +665,7 @@ export class HomeMaintenancePanel extends LitElement {
     static styles = commonStyle;
 }
 
-customElements.define("home-maintenance-panel", HomeMaintenancePanel);
+// An open tab keeps the element it loaded until it's reloaded
+if (!customElements.get("home-maintenance-panel")) {
+    customElements.define("home-maintenance-panel", HomeMaintenancePanel);
+}
