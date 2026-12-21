@@ -18,10 +18,12 @@
                 "title": "Create New Task",
                 "fields": {
                     "title": {
-                        "heading": "Task Title"
+                        "heading": "Task Title",
+                        "helper": "e.g. Clean the dryer vent"
                     },
                     "interval_value": {
-                        "heading": "Interval"
+                        "heading": "Interval",
+                        "helper": "Days, weeks or months between each time, per Interval Type"
                     },
                     "interval_type": {
                         "heading": "Interval Type"
@@ -70,7 +72,8 @@
                 "title": "Edit Task",
                 "fields": {
                     "interval_value": {
-                        "heading": "Interval"
+                        "heading": "Interval",
+                        "helper": "Days, weeks or months between each time, per Interval Type"
                     },
                     "interval_type": {
                         "heading": "Interval Type"

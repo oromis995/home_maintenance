@@ -18,10 +18,12 @@
                 "title": "Créer une nouvelle Tâche",
                 "fields": {
                     "title": {
-                        "heading": "Titre de la Tâche"
+                        "heading": "Titre de la Tâche",
+                        "helper": "p. ex. Nettoyer la gaine du sèche-linge"
                     },
                     "interval_value": {
-                        "heading": "Intervalle"
+                        "heading": "Intervalle",
+                        "helper": "Jours, semaines ou mois entre deux exécutions, selon le Type d'Intervalle"
                     },
                     "interval_type": {
                         "heading": "Type d'Intervalle"
@@ -70,7 +72,8 @@
                 "title": "Modifier Tâche",
                 "fields": {
                     "interval_value": {
-                        "heading": "Intervalle"
+                        "heading": "Intervalle",
+                        "helper": "Jours, semaines ou mois entre deux exécutions, selon le Type d'Intervalle"
                     },
                     "interval_type": {
                         "heading": "Type d'Intervalle"

@@ -18,10 +18,12 @@
                 "title": "Neue Aufgabe erstellen",
                 "fields": {
                     "title": {
-                        "heading": "Aufgabentitel"
+                        "heading": "Aufgabentitel",
+                        "helper": "z. B. Trocknerabluft reinigen"
                     },
                     "interval_value": {
-                        "heading": "Intervall"
+                        "heading": "Intervall",
+                        "helper": "Tage, Wochen oder Monate zwischen zwei Durchführungen, je nach Intervalltyp"
                     },
                     "interval_type": {
                         "heading": "Intervalltyp"
@@ -70,7 +72,8 @@
                 "title": "Aufgabe bearbeiten",
                 "fields": {
                     "interval_value": {
-                        "heading": "Intervall"
+                        "heading": "Intervall",
+                        "helper": "Tage, Wochen oder Monate zwischen zwei Durchführungen, je nach Intervalltyp"
                     },
                     "interval_type": {
                         "heading": "Intervalltyp"

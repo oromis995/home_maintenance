@@ -18,10 +18,12 @@
                 "title": "Nieuwe taak",
                 "fields": {
                     "title": {
-                        "heading": "Taaknaam"
+                        "heading": "Taaknaam",
+                        "helper": "bijv. Ventilatie van de droger reinigen"
                     },
                     "interval_value": {
-                        "heading": "Interval"
+                        "heading": "Interval",
+                        "helper": "Dagen, weken of maanden tussen twee keer, volgens Intervaltype"
                     },
                     "interval_type": {
                         "heading": "Intervaltype"
@@ -70,7 +72,8 @@
                 "title": "Wijzig taak",
                 "fields": {
                     "interval_value": {
-                        "heading": "Interval"
+                        "heading": "Interval",
+                        "helper": "Dagen, weken of maanden tussen twee keer, volgens Intervaltype"
                     },
                     "interval_type": {
                         "heading": "Intervaltype"

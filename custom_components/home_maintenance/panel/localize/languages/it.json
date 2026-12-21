@@ -18,10 +18,12 @@
                 "title": "Crea nuova mansione",
                 "fields": {
                     "title": {
-                        "heading": "Titolo mansione"
+                        "heading": "Titolo mansione",
+                        "helper": "es. Pulire il filtro dell'asciugatrice"
                     },
                     "interval_value": {
-                        "heading": "Intervallo"
+                        "heading": "Intervallo",
+                        "helper": "Ogni quanti giorni, settimane o mesi, secondo il Tipo di intervallo"
                     },
                     "interval_type": {
                         "heading": "Tipo di intervallo"
@@ -70,7 +72,8 @@
                 "title": "Modifica mansione",
                 "fields": {
                     "interval_value": {
-                        "heading": "Intervallo"
+                        "heading": "Intervallo",
+                        "helper": "Ogni quanti giorni, settimane o mesi, secondo il Tipo di intervallo"
                     },
                     "interval_type": {
                         "heading": "Tipo di intervallo"
