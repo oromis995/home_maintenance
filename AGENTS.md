@@ -67,8 +67,12 @@ Work lands here; upstream may merge any of it, so keep it mergeable.
   release that pins it: in `requirements.txt` or in `tests.yml`.
 - Install with HA's `package_constraints.txt` for that version (as
   `scripts/setup` does), or dependencies drift from what HA pins.
-- Tests stub the sidebar panel (HA's frontend package isn't installed) and
-  look sensors up by task ID, since HA's entity ID naming varies by version.
+- The panel is what HA updates break: HA's frontend removed `ha-md-menu`
+  in 2026.3. `test_panel.py` checks every `ha-*` element the panel uses is
+  defined in that HA's `home-assistant-frontend` (version from HA's
+  constraints). It catches removed or renamed elements, not changed behaviour.
+- `test_init.py` stubs the panel's registration and looks sensors up by task
+  ID, since HA's entity ID naming varies by version.
 - `config_flow.py`'s `VERSION = "1.1.0"` is a string where HA expects an int.
   Existing entries store that string, so leave it.
 - The owner tests on their own Home Assistant through HACS, after release.
