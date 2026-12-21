@@ -11,12 +11,6 @@ Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstre
 
 - Issue #59 asks for Dutch: no PR.
 
-## UI and README
-
-- Issue #111 Add Task button unstyled; PR #96, PR #107 restyle it. Both
-  conflict; check the button first, #122 changed it to ha-button.
-- PR #97 README wording: clean. Keep the fork note at the top.
-
 ## Task fields
 
 - PR #101 description field, closes issue #70: clean.
