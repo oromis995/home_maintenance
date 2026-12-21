@@ -1,0 +1,102 @@
+{
+    "common": {
+        "loading": "Laden...",
+        "none": "Geen",
+        "no_tasks": "Geen taken gevonden."
+    },
+    "intervals": {
+        "day": "Dag",
+        "days": "Dagen",
+        "week": "Week",
+        "weeks": "Weken",
+        "month": "Maand",
+        "months": "Maanden"
+    },
+    "panel": {
+        "cards": {
+            "new": {
+                "title": "Nieuwe taak",
+                "fields": {
+                    "title": {
+                        "heading": "Taaknaam"
+                    },
+                    "interval_value": {
+                        "heading": "Interval"
+                    },
+                    "interval_type": {
+                        "heading": "Intervaltype"
+                    },
+                    "last_performed": {
+                        "heading": "Laatst uitgevoerd",
+                        "helper": "Laat leeg om de datum van vandaag te gebruiken"
+                    },
+                    "tag": {
+                        "heading": "Tag"
+                    },
+                    "icon": {
+                        "heading": "Icoon"
+                    },
+                    "label": {
+                        "heading": "Label(s)"
+                    }
+                },
+                "sections": {
+                    "optional": "Optionele instellingen"
+                },
+                "actions": {
+                    "add_task": "Voeg taak toe"
+                },
+                "alerts": {
+                    "required": "Vul alle velden in",
+                    "error": "Fout bij het toevoegen van de taak. Zie de console voor details."
+                }
+            },
+            "current": {
+                "title": "Huidige taken",
+                "no_items": "Geen taken gevonden.",
+                "every": "elke",
+                "last": "Laatst",
+                "next": "Volgende keer",
+                "actions": {
+                    "complete": "Voltooien",
+                    "edit": "Wijzig",
+                    "remove": "Verwijder"
+                },
+                "confirm_remove": "Weet je zeker dat je deze taak wilt verwijderen?"
+            }
+        },
+        "dialog": {
+            "edit_task": {
+                "title": "Wijzig taak",
+                "fields": {
+                    "interval_value": {
+                        "heading": "Interval"
+                    },
+                    "interval_type": {
+                        "heading": "Intervaltype"
+                    },
+                    "last_performed": {
+                        "heading": "Laatst uitgevoerd",
+                        "helper": "Laat leeg om de datum van vandaag te gebruiken"
+                    },
+                    "tag": {
+                        "heading": "Tag"
+                    },
+                    "icon": {
+                        "heading": "Icoon"
+                    },
+                    "label": {
+                        "heading": "Label(s)"
+                    }
+                },
+                "sections": {
+                    "optional": "Optionele instellingen"
+                },
+                "actions": {
+                    "cancel": "Annuleer",
+                    "save": "Bewaar"
+                }
+            }
+        }
+    }
+}

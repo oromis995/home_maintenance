@@ -3,6 +3,7 @@ import * as de from './languages/de.json'; // German translation
 import * as fr from './languages/fr.json';
 import * as uk from './languages/uk.json';
 import * as it from './languages/it.json';
+import * as nl from './languages/nl.json';
 
 import IntlMessageFormat from 'intl-messageformat';
 
@@ -12,6 +13,7 @@ var languages: any = {
     fr: fr,
     uk: uk,
     it: it,
+    nl: nl,
 };
 
 export function localize(string: string, language: string, ...args: any[]): string {
