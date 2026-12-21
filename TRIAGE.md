@@ -5,12 +5,7 @@ easiest and most important first. Work one group per branch; drop items as
 they land.
 
 Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstream/pr/*'`.
-"Conflicts" means against the current branch after #122.
-
-## Waiting on a test in Home Assistant
-
-- Issues #118, #125, #52 (edit/delete menu broken or misplaced) and #111
-  (Add Task button unstyled): #122 replaced those elements; close if fixed.
+"Conflicts" means against main.
 
 ## Translations
 
@@ -20,8 +15,8 @@ Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstre
 
 ## UI and README
 
-- PR #96, PR #107 restyle the Add Task button: both conflict; may be moot
-  after #122 (see #111).
+- Issue #111 Add Task button unstyled; PR #96, PR #107 restyle it. Both
+  conflict; check the button first, #122 changed it to ha-button.
 - PR #97 README wording: clean. Keep the fork note at the top.
 
 ## Task fields
@@ -58,4 +53,3 @@ Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstre
 
 - Issue #120 "Is this still being maintained?": point users at the fork.
   Public post; wording needs the owner's OK.
-- Superseded, skip: PR #119 (by #122), PR #74 and PR #113 (bumps in #122).
