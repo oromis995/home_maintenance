@@ -65,7 +65,7 @@ class HomeMaintenanceSensor(BinarySensorEntity):
             identifiers={(const.DOMAIN, const.DEVICE_KEY)},
             name=const.NAME,
             model=const.NAME,
-            sw_version=const.VERSION,
+            sw_version=self.hass.data[const.DOMAIN]["version"],
             manufacturer=const.MANUFACTURER,
         )
 
