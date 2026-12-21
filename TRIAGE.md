@@ -11,6 +11,12 @@ Upstream PR branches: `git fetch upstream '+refs/pull/*/head:refs/remotes/upstre
 
 - Issue #59 asks for Dutch: no PR.
 
+## Panel layout (seen on v1.5.6, no issue)
+
+- Large gaps between Task Title, Interval and Interval Type; desktop and
+  Android.
+- "Next Due" column header cut off as "Next …" on desktop.
+
 ## Task fields
 
 - PR #101 description field, closes issue #70: clean.
