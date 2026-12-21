@@ -5,9 +5,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Get version
         id: version
@@ -18,9 +20,9 @@ jobs:
           sed -i 's/v0.0.0/${{ steps.version.outputs.version }}/' custom_components/home_maintenance/manifest.json
 
           cd custom_components/home_maintenance/
-          zip ../../home_maintenance.zip ./* translations/* panel/dist/* -x '.*'
+          zip ../../home_maintenance.zip ./* translations/* panel/dist/* brand/* -x '.*'
       - name: Upload ZIP to Release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
           files: home_maintenance.zip
         env:

@@ -4,7 +4,6 @@ import secrets
 from typing import Any
 
 from homeassistant.config_entries import (
-    CONN_CLASS_LOCAL_POLL,
     ConfigEntry,
     ConfigFlow,
     ConfigFlowResult,
@@ -24,7 +23,6 @@ class HomeMaintenanceConfigFlow(ConfigFlow, domain=DOMAIN):
     """Config flow for Home Maintenenance."""
 
     VERSION = "1.1.0"
-    CONNECTION_CLASS = CONN_CLASS_LOCAL_POLL
 
     async def async_step_user(
         self, user_input: dict[str, Any] | None = None
