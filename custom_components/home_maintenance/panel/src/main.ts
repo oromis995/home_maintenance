@@ -301,11 +301,12 @@ export class HomeMaintenancePanel extends LitElement {
         }
     }
 
-    private _computeHelper = (schema: { name: string }): string => {
+    // undefined, not "": HA's inputs reserve a line for an empty helper
+    private _computeHelper = (schema: { name: string }): string | undefined => {
         try {
-            return localize(`panel.cards.new.fields.${schema.name}.helper`, this.hass!.language) ?? "";
+            return localize(`panel.cards.new.fields.${schema.name}.helper`, this.hass!.language) || undefined;
         } catch {
-            return "";
+            return undefined;
         }
     }
 
@@ -317,11 +318,11 @@ export class HomeMaintenancePanel extends LitElement {
         }
     }
 
-    private _computeEditHelper = (schema: { name: string }): string => {
+    private _computeEditHelper = (schema: { name: string }): string | undefined => {
         try {
-            return localize(`panel.dialog.edit_task.fields.${schema.name}.helper`, this.hass!.language) ?? "";
+            return localize(`panel.dialog.edit_task.fields.${schema.name}.helper`, this.hass!.language) || undefined;
         } catch {
-            return "";
+            return undefined;
         }
     }
 
