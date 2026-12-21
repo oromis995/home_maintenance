@@ -7,7 +7,6 @@ import type { HomeAssistant } from "custom-card-helpers";
 import { formatDateNumeric } from "custom-card-helpers";
 
 import { localize } from '../localize/localize';
-import { VERSION } from "./const";
 import { loadConfigDashboard } from "./helpers";
 import { commonStyle } from './styles'
 import { EntityRegistryEntry, IntegrationConfig, IntervalType, INTERVAL_TYPES, getIntervalTypeLabels, Label, Task, Tag } from './types';
@@ -27,6 +26,7 @@ interface TaskFormData {
 export class HomeMaintenancePanel extends LitElement {
     @property() hass?: HomeAssistant;
     @property() narrow!: boolean;
+    @property({ attribute: false }) panel?: { config: { version: string } };
 
     @state() private tags: Tag[] | null = null;
     @state() private tasks: Task[] = [];
@@ -409,7 +409,7 @@ export class HomeMaintenancePanel extends LitElement {
                         ${this.config?.options.sidebar_title}
                     </div>
                     <div class="version">
-                        v${VERSION}
+                        v${this.panel?.config.version}
                     </div>
                 </div>
             </div>

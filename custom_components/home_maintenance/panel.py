@@ -20,7 +20,9 @@ from .const import (
 _LOGGER = logging.getLogger(__name__)
 
 
-async def async_register_panel(hass: HomeAssistant, entry: ConfigEntry) -> None:
+async def async_register_panel(
+    hass: HomeAssistant, entry: ConfigEntry, version: str
+) -> None:
     """Register custom panel for Home Maintenance."""
     static_path = os.path.join(os.path.dirname(__file__), "panel", "dist")  # noqa: PTH118, PTH120
 
@@ -40,11 +42,12 @@ async def async_register_panel(hass: HomeAssistant, entry: ConfigEntry) -> None:
         hass,
         webcomponent_name=PANEL_NAME,
         frontend_url_path=PANEL_URL,
-        module_url=PANEL_API_URL,
+        # The version in the URL makes browsers fetch the panel anew per release
+        module_url=f"{PANEL_API_URL}?v={version}",
         sidebar_title=sidebar_title,
         sidebar_icon=PANEL_ICON,
         require_admin=admin_only,
-        config={},
+        config={"version": version},
     )
 
 

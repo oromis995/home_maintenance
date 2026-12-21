@@ -12,6 +12,7 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.entity_registry import RegistryEntry  # noqa: TC002
 from homeassistant.helpers.typing import ConfigType
+from homeassistant.loader import async_get_integration
 from homeassistant.util import dt as dt_util
 
 from . import const
@@ -55,6 +56,10 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     task_store = TaskStore(hass)
     await task_store.async_load()
 
+    # Installed version, written into manifest.json by the release workflow
+    integration = await async_get_integration(hass, const.DOMAIN)
+    version = str(integration.version).removeprefix("v")
+
     # Register Device
     device_registry = dr.async_get(hass)
     device = device_registry.async_get_or_create(
@@ -62,7 +67,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         identifiers={(const.DOMAIN, const.DEVICE_KEY)},
         name=const.NAME,
         model=const.NAME,
-        sw_version=const.VERSION,
+        sw_version=version,
         manufacturer=const.MANUFACTURER,
     )
 
@@ -71,6 +76,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         "add_entities": None,
         "entry_id": entry.entry_id,
         "device_id": device.id,
+        "version": version,
         "store": task_store,
         "entities": {},
     }
@@ -78,7 +84,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     await hass.config_entries.async_forward_entry_setups(entry, [PLATFORM])
 
     # Register the panel (frontend)
-    await async_register_panel(hass, entry)
+    await async_register_panel(hass, entry, version)
 
     # Websocket support
     await async_register_websockets(hass)
