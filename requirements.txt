@@ -1,3 +1,4 @@
-homeassistant==2026.3
+homeassistant==2026.10.4
+pytest-homeassistant-custom-component==0.13.375
 colorlog==6.10.1
 ruff==0.15.7
