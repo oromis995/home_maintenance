@@ -1,7 +1,9 @@
 ## About this fork
 All credit goes to TJPoorman. 
-Goal is to simply get it back to working again. Maintaining this fork is not in my interests, so keep that in mind. May do so if enough interest is garnered.
-All contents will be vibe coded and only fixed professionally if I can find the time.
+Goal is to keep things lean and get it back to working again, while addressing issues and PRs from the core project while they are there. Maintaining this fork is not in my interests, so I will likely only notice issues if I encounter them myself, or if someone adds issues. So if you see something wrong, say something.
+
+
+
 
 # 🏠 Home Maintenance Tracker for Home Assistant
 
